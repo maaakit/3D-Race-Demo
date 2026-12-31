@@ -86,6 +86,18 @@ Graphics-mode limitations:
 - The cartridge starts the race demo in Atari mode; there is currently no Atari file browser, ATR disk handling, or CAR/XEX launching.
 - The firmware included here is the A8 3D Race Demo build. Firmware updates are published through this repository's Releases and documented in [CHANGELOG.md](CHANGELOG.md).
 
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) for the full release history.
+
+### v0.1.0 — Initial release (2026-12-31)
+
+Initial release of the A8 3D Race Demo firmware:
+
+- Built-in 3D race demo with start lights, three selectable stages, AI opponents, lap/position indicators, and a speedometer.
+- GTIA Mode 10 + PMG renderer with per-scanline DLI palette updates: 160×216 logical resolution, up to 8 colors per scanline, and up to 128 colors on screen.
+- POKEY audio: engine sound, tyre skid, collisions, passing-car tones, start-light tones, lap beeps, and a finish jingle.
+
 ## Credits and inspiration
 
 A8 3D Race Demo is inspired by and builds on [A8PicoCart](https://github.com/robinhedwards/A8PicoCart), an open-hardware cartridge project for Atari 8-bit computers created by **Robin Edwards** (`electrotrains` on AtariAge). The original A8PicoCart hardware design, boot ROM, and firmware by Robin Edwards form the foundation of this project; the PCB designs, 3D-printable case files, and original documentation are available in the [A8PicoCart repository](https://github.com/robinhedwards/A8PicoCart).

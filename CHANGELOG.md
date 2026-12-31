@@ -2,11 +2,12 @@
 
 All notable changes to the A8 3D Race Demo firmware are documented in this file.
 
-## v0.1.0 - 2026-12-31
+## v0.1.0 - 2026-12-31 (Initial release)
 
-### Changes
+Initial release of the A8 3D Race Demo firmware for the A8PicoCart / A8 3D Race Demo cartridge on Atari 8-bit XL/XE.
 
-- Initial public firmware release.
+### Features
+
 - Built-in 3D race demo that starts automatically on an Atari, with start lights, three selectable stages, AI opponents, lap/position indicators, and a speedometer.
 - GTIA Mode 10 + PMG renderer with per-scanline DLI palette updates: 160×216 logical resolution, up to 8 colors per scanline, and up to 128 colors on screen.
 - POKEY audio: engine sound, tyre skid, collisions, passing-car tones, start-light tones, lap beeps, and a finish jingle.
