@@ -31,6 +31,15 @@ A new firmware version can be flashed the same way; no Atari-side software or lo
 
 The fire button and `OPTION` are not used by the current race demo.
 
+## On-screen indicators
+
+- **Top left:** laps remaining (one digit; values above 9 are shown as `9`).
+- **Top center:** current speed in km/h on a three-digit display (values above 999 are shown as `999`).
+- **Top right:** current race position (one digit; positions above 9 are shown as `9`).
+- **Left panel during the start sequence:** four-lamp start signal — three red lamps illuminate in sequence, followed by green. The panel disappears once the start sequence completes.
+
+The current HUD does not display a race timer, gear indicator, or minimap.
+
 ## Current features
 
 - Built-in race game that starts automatically when the cartridge is connected to an Atari.
